@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "PhilGEPS"
+  },
+  "description": {
+    "en": "Local extension for data from the Philippine Government Electronic Procurement System (PhilGEPS): adds a total value to items (PhilGEPS 'Item Budget') and identifiers to contracts (PhilGEPS 'Contract No')."
+  },
+  "documentationUrl": {
+    "en": "https://github.com/REPLACE-ME/ocds_philgeps_extension"
+  },
+  "compatibility": [
+    "1.1"
+  ],
+  "schemas": [
+    "release-schema.json"
+  ]
+}
