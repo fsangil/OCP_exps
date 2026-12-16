@@ -1,0 +1,53 @@
+{
+  "definitions": {
+    "Item": {
+      "properties": {
+        "totalValue": {
+          "title": "Total value",
+          "description": "The total value of this line item (its approved budget), i.e. normally the quantity multiplied by the unit value. In PhilGEPS, this is the 'Item Budget' of the line item.",
+          "$ref": "#/definitions/Value"
+        }
+      }
+    },
+    "Contract": {
+      "properties": {
+        "identifiers": {
+          "title": "Identifiers",
+          "description": "Identifiers for this contract. This field can be used to provide the contract number assigned by the buyer or procuring entity, as reported in PhilGEPS ('Contract No'), especially where it cannot be used as `contracts.id` because several awards share the same contract number.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/SimpleIdentifier"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "SimpleIdentifier": {
+      "title": "Identifier",
+      "description": "An identifier.",
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "scheme": {
+          "title": "Scheme",
+          "description": "The list, register or system from which the identifier is taken.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "id": {
+          "title": "ID",
+          "description": "The identifier taken from the scheme.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      }
+    }
+  }
+}
